@@ -1,0 +1,69 @@
+.map-spatial-loading {
+  position: absolute;
+  inset: 0;
+  z-index: 1100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.map-spatial-loading-skeleton {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    110deg,
+    rgba(26, 34, 44, 0.55) 0%,
+    rgba(42, 53, 68, 0.35) 45%,
+    rgba(26, 34, 44, 0.55) 90%
+  );
+  background-size: 200% 100%;
+  animation: map-skeleton-shimmer 1.35s ease-in-out infinite;
+}
+
+@keyframes map-skeleton-shimmer {
+  0% {
+    background-position: 100% 0;
+  }
+  100% {
+    background-position: -100% 0;
+  }
+}
+
+.map-spatial-loading-panel {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  padding: 22px 28px;
+  border-radius: 12px;
+  background: rgba(15, 20, 25, 0.88);
+  border: 1px solid var(--pyg-border, #2a3544);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+  pointer-events: auto;
+}
+
+.map-spatial-loading-spinner {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 3px solid rgba(61, 139, 253, 0.2);
+  border-top-color: var(--pyg-accent, #3d8bfd);
+  animation: map-spinner-rotate 0.72s linear infinite;
+}
+
+@keyframes map-spinner-rotate {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.map-spatial-loading-text {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--pyg-muted, #8b9aab);
+  text-transform: uppercase;
+}

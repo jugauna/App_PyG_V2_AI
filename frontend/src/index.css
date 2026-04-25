@@ -1,0 +1,54 @@
+:root {
+  --navbar-height: 54px;
+  --app-viewport-height: 100dvh;
+  --pyg-chat-panel: #1a1c23;
+  --pyg-chat-panel-border: #2a2d38;
+  --pyg-bg: #0f1419;
+  --pyg-surface: #1a222c;
+  --pyg-border: #2a3544;
+  --pyg-text: #e6edf3;
+  --pyg-muted: #8b9aab;
+  --pyg-accent: #3d8bfd;
+  --pyg-accent-dim: rgba(61, 139, 253, 0.12);
+  --font-ui: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: ui-monospace, 'Cascadia Code', Consolas, monospace;
+  font-family: var(--font-ui);
+  font-size: 13px;
+  line-height: 1.35;
+  color: var(--pyg-text);
+  background: var(--pyg-bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  min-height: var(--app-viewport-height);
+  height: var(--app-viewport-height);
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}

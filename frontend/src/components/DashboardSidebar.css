@@ -1,0 +1,131 @@
+.dashboard-sidebar {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  background: rgba(18, 24, 32, 0.98);
+  border-right: 1px solid var(--pyg-border, #2a3544);
+  color: var(--pyg-fg, #e8edf4);
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.dashboard-sidebar-head {
+  padding: 14px 14px 12px;
+  border-bottom: 1px solid var(--pyg-border, #2a3544);
+  flex-shrink: 0;
+}
+
+.dashboard-sidebar-title {
+  margin: 0 0 12px;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--pyg-muted, #8b9aab);
+}
+
+.dashboard-year-label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.dashboard-year-caption {
+  font-size: 11px;
+  color: var(--pyg-muted, #8b9aab);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.dashboard-year-select {
+  font: inherit;
+  font-size: 13px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid var(--pyg-border, #2a3544);
+  background: rgba(26, 34, 44, 0.95);
+  color: var(--pyg-fg, #e8edf4);
+  cursor: pointer;
+}
+
+.dashboard-sidebar-section {
+  flex: 1 1 0;
+  min-height: 120px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-bottom: 1px solid var(--pyg-border, #2a3544);
+}
+
+.dashboard-sidebar-section:last-child {
+  border-bottom: none;
+}
+
+.dashboard-sidebar-heading {
+  margin: 0;
+  padding: 10px 14px 8px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--pyg-muted, #8b9aab);
+  flex-shrink: 0;
+}
+
+.dashboard-sidebar-list {
+  list-style: none;
+  margin: 0;
+  padding: 0 8px 12px;
+  overflow-y: auto;
+  flex: 1 1 0;
+  scrollbar-gutter: stable;
+}
+
+.dashboard-sidebar-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 6px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12px;
+  line-height: 1.35;
+}
+
+.dashboard-sidebar-row:hover {
+  background: rgba(61, 139, 253, 0.08);
+}
+
+@keyframes dashboard-hint-flash {
+  0% {
+    box-shadow: inset 0 0 0 1px rgba(61, 139, 253, 0.95);
+    background: rgba(61, 139, 253, 0.24);
+  }
+  35% {
+    box-shadow: inset 0 0 0 2px rgba(61, 139, 253, 0.65);
+    background: rgba(61, 139, 253, 0.14);
+  }
+  100% {
+    box-shadow: inset 0 0 0 0 transparent;
+    background: transparent;
+  }
+}
+
+.dashboard-sidebar-row.dashboard-sidebar-row--hint-flash {
+  animation: dashboard-hint-flash 1.05s ease-out 1;
+}
+
+.dashboard-sidebar-row input {
+  margin-top: 2px;
+  flex-shrink: 0;
+  accent-color: var(--pyg-accent, #3d8bfd);
+}
+
+.dashboard-sidebar-label-text {
+  word-break: break-word;
+}

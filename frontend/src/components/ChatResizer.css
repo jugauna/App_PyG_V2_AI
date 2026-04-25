@@ -1,0 +1,23 @@
+.chat-resizer {
+  flex: 0 0 6px;
+  width: 6px;
+  min-width: 6px;
+  align-self: stretch;
+  margin: 0;
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: col-resize;
+  z-index: 5;
+  transition: background-color 0.15s ease;
+}
+
+.chat-resizer:hover,
+.chat-resizer:focus-visible {
+  background: rgba(30, 58, 95, 0.55);
+  box-shadow: inset 0 0 0 1px rgba(61, 139, 253, 0.35);
+}
+
+.chat-resizer:focus-visible {
+  outline: none;
+}

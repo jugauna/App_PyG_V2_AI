@@ -1,0 +1,7 @@
+openai>=2.32
+duckdb>=1.5
+fastapi>=0.136
+uvicorn>=0.45
+pandas>=3.0
+pyarrow>=24
+python-dotenv>=1.0
